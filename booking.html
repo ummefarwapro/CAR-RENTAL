@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bookings</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+
+    <!-- navbar start -->
+
+   <nav class="navbar navbar-expand-lg broder">
+  <div class="container-fluid ">
+    <a class="navbar-brand ms-5" href="#"><img src="https://car-rental-three-delta.vercel.app/assets/logo-CF3gF4eH.svg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse mt-4 mb-4 d-flex" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4">
+        <li class="nav-item">
+ <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+ <a class="nav-link active" aria-current="page" href="cars.html">Cars</a>
+
+        </li>
+        <li class="nav-item">
+ <a class="nav-link active" aria-current="page" href="booking.html"> My Bookings</a>
+
+        </li>
+      </ul>
+      <form class="d-flex ms-4 me-5" role="search">
+        <input  class="form-control me-2 rounded-pill " type="search " placeholder="Search Products " 
+        aria-label="Search" />
+        <button class="btn btn-outline-primary text-white bg-primary" type="submit">Login</button>
+
+      </form>
+    </div>
+  </div>
+</nav>
+
+ <!-- navbar end -->
+
+<!-- booking section -->
+
+<div class="container">
+<p class="h3-section-3 mb-0">Bookings...</p>
+
+<p class="text-secondary para3">View and manage your all cars bookings
+</p>
+
+
+
+<!-- .booking-card{
+    border:1px solid #e5e5e5;
+    border-radius:15px;
+    padding:20px;
+}
+
+.car-img{
+    width:320px;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.badge-confirm{
+    background:#dff7ea;
+    color:#198754;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.price{
+    color:#0d6efd;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.icon{
+    color:#0d6efd;
+    margin-right:8px;
+}
+
+@media(max-width:768px){
+    .price{
+        font-size:28px;
+    }
+
+    .car-img{
+        width:100%;
+        height:auto;
+    }
+} -->
+<!-- first card -->
+
+<div class="container my-5">
+
+<div class="booking-card">
+
+<div class="row align-items-center">
+
+<div class="col-lg-3">
+<img src="https://car-rental-three-delta.vercel.app/assets/car_image1-Csb8-4hg.png" 
+class="car-img w-75 mt-4">
+
+<h5 class="mt-3 ">BMW X5</h5>
+
+<p class="text-secondary ">
+    <small>2006 . SUV . New York
+</small>
+</p>
+</div>
+
+<div class="col-lg-3 text-lg-start mt-4 mt-lg-0">
+
+<div class="d-flex gap-3 mb-4">
+<span class="badge bg-light text-dark p-2 fz-4">
+Booking #1
+</span>
+
+<button type="button" class="btn btn-light rounded-pill text-success bg mb-2 mt-0"><small>Comfirmed</small></button>
+
+</div>
+
+<p>
+ <i class="fa-regular fa-calendar text-primary"></i>
+<strong>Rental period</strong><br>
+<small class="text-secondary">2025-06-13 To 2025-06-14</small>
+</p>
+
+<p>
+ <i class="fa-solid fa-location-dot text-primary"></i>
+<strong>Pick-Up Location</strong><br>
+<small class="text-secondary">New York</small></p>
+
+</div>
+
+<div class="col-lg-3 text-lg-end mt-4 mt-lg-0">
+
+<p class="mb-1 text-secondary">
+Total price
+</p>
+
+<div class="price text-primary fs-3 fw-bold">
+$440
+</div>
+
+<p class="text-secondary">
+Booked on 2025-06-10
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- first card end -->
+
+<!-- second card start -->
+
+<div class="container my-5 ">
+
+<div class="booking-card ">
+
+<div class="row align-items-center">
+
+<div class="col-lg-3">
+<img src="https://car-rental-three-delta.vercel.app/assets/car_image2-CSZrUwFM.png" 
+class="car-img w-75 toyota mt-5">
+
+<h5 class="mt-3 ">Toyota Corolla</h5>
+
+<p class="text-secondary ">
+    <small>2021 . Sedan . Chicago
+</small>
+</p>
+</div>
+
+<div class="col-lg-3 text-lg-start mt-4 mt-lg-0 ">
+
+<div class="d-flex gap-3 mb-4">
+<span class="badge bg-light text-dark p-2 fz-4">
+Booking #2
+</span>
+
+<button type="button" class="btn btn-light rounded-pill text-danger bg2 mb-2 mt-0">
+    <small>Pending</small></button>
+
+</div>
+
+<p>
+ <i class="fa-regular fa-calendar text-primary"></i>
+<strong>Rental period</strong><br>
+<small class="text-secondary">2025-06-12 To 2025-06-12</small>
+</p>
+
+<p>
+ <i class="fa-solid fa-location-dot text-primary"></i>
+<strong>Pick-Up Location</strong><br>
+<small class="text-secondary">Chicago</small></p>
+
+</div>
+
+<div class="col-lg-3 text-lg-end mt-4 mt-lg-0">
+
+<p class="mb-1 text-secondary">
+Total price
+</p>
+
+<div class="price text-primary fs-3 fw-bold">
+$130
+</div>
+
+<p class="text-secondary">
+Booked on 2025-06-10
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- second card end -->
+
+<!-- third card start -->
+
+<div class="container my-5 ">
+
+<div class="booking-card ">
+
+<div class="row align-items-center">
+
+<div class="col-lg-3">
+<img src="https://car-rental-three-delta.vercel.app/assets/car_image3-DuXKQfKm.png" 
+class="car-img w-75 mt-5">
+
+<h5 class="mt-3 ">Jeep Wrangler</h5>
+
+<p class="text-secondary ">
+    <small>2023 . SUV . Los Angeles
+</small>
+</p>
+</div>
+
+<div class="col-lg-3 text-lg-start mt-4 mt-lg-0">
+
+<div class="d-flex gap-3 mb-4">
+<span class="badge bg-light text-dark p-2 fz-4">
+Booking #3
+</span>
+
+<button type="button" class="btn btn-light rounded-pill text-danger bg2 mb-2 mt-0">
+    <small>Pending</small></button>
+
+</div>
+
+<p>
+ <i class="fa-regular fa-calendar text-primary"></i>
+<strong>Rental period</strong><br>
+<small class="text-secondary">2025-06-11 To 2025-06-12</small>
+</p>
+
+<p>
+ <i class="fa-solid fa-location-dot text-primary"></i>
+<strong>Pick-Up Location</strong><br>
+<small class="text-secondary">Lose Angeles</small></p>
+
+</div>
+
+<div class="col-lg-3 text-lg-end mt-4 mt-lg-0">
+
+<p class="mb-1 text-secondary">
+Total price
+</p>
+
+<div class="price text-primary fs-3 fw-bold">
+$600
+</div>
+
+<p class="text-secondary">
+Booked on 2025-06-10
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- third card end -->
+
+<!-- four card start -->
+
+<div class="container my-5">
+
+<div class="booking-card">
+
+<div class="row align-items-center">
+
+<div class="col-lg-3">
+<img src="https://car-rental-three-delta.vercel.app/assets/car_image4-YvfLgyPI.png" 
+class="car-img w-75 mt-5">
+
+<h5 class="mt-3 ">Ford Neo 6</h5>
+
+<p class="text-secondary ">
+    <small>2022 . Sedan . Houston
+</small>
+</p>
+</div>
+
+<div class="col-lg-3 text-lg-start mt-4 mt-lg-0">
+
+<div class="d-flex gap-3 mb-4">
+<span class="badge bg-light text-dark p-2 fz-4">
+Booking #4
+</span>
+
+<button type="button" class="btn btn-light rounded-pill text-success bg mb-2 mt-0"><small>Comfirmed</small></button>
+
+</div>
+
+<p>
+ <i class="fa-regular fa-calendar text-primary"></i>
+<strong>Rental period</strong><br>
+<small class="text-secondary">2025-06-11 To 2025-06-12</small>
+</p>
+
+<p>
+ <i class="fa-solid fa-location-dot text-primary"></i>
+<strong>Pick-Up Location</strong><br>
+<small class="text-secondary">Houston</small></p>
+
+</div>
+
+<div class="col-lg-3 text-lg-end mt-4 mt-lg-0">
+
+<p class="mb-1 text-secondary">
+Total price
+</p>
+
+<div class="price text-primary fs-3 fw-bold">
+$440
+</div>
+
+<p class="text-secondary">
+Booked on 2025-06-10
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- four card end -->
+
+<!-- footer start -->
+
+<footer>
+
+<div class="container text-start">
+  <div class="row">    
+
+    <div class="col-12 col-md-3 colum2">
+            <img src="https://car-rental-three-delta.vercel.app/assets/logo-CF3gF4eH.svg" class="img-fluid
+ start-img mb-0" alt="">
+
+<p class="mt-3 text-secondary">Premium car rental service with a wide selection of 
+     luxury and everyday vehicles for all your driving 
+      needs.
+</p>
+<div d-flex  gap-5 mt-3>
+    <i class="fa-brands fa-facebook-f  text-secondary"></i>
+<i class="fa-brands fa-square-instagram text-secondary"></i>
+<i class="fa-brands fa-twitter text-secondary"></i>
+<i class="fa-solid fa-envelope text-secondary"></i>
+</div>
+
+    </div>
+    <div class="col-12 col-md-3 colum1">
+      <p class="fw-bold">Quicks links</p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Home</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Brower Cars</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">List Your Car</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">About Us</a></p>
+    </div>
+    <div class="col-12 col-md-3 colum1">
+            <p class="fw-bold">Resources</p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Help Center</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Terms & Services</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Privacy Policy</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Insurance</a></p>
+    </div>
+
+        <div class="col-12 col-md-3 colum1">
+            <p class="fw-bold">Resources</p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Help Center</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Terms & Services</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Privacy Policy</a></p>
+<p><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" href="#">Insurance</a></p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container">
+
+<div class="section2"></div>
+
+<div class="section3"></div>
+
+
+</div>
+</footer>
+<!-- footer end -->
+
+
+<!-- second footer -->
+
+<footer>
+<div class="container">
+  <div class="row justify-content-between">
+    <div class="col-4">
+      <p class=" text-secondary mt-4">
+<small>© 2026 PrebuiltUI. All rights reserved.</small></p>
+    </div>
+    <div class="col-4 ">
+      <div class="d-flex mt-4 gap-3 end">
+
+<p><small><a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" 
+  href="#"> Privacy</a></small></p>
+<p><small>  <a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary"
+   href="#"> Privacy</a></small></p>
+<p><small>  <a class="link-offset-2 link-underline link-underline-opacity-0 text-secondary" 
+  href="#">Cookes</a></small>
+</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</footer>
+
+<!-- footer end -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
